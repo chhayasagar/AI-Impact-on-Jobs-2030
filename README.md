@@ -77,6 +77,6 @@ streamlit run App.py
 
 **Chhaya Sagar**
 
-MCA Student | Aspiring Data Analyst
+MCA Student | Aspiring Data Analyst | Data Science
 
 Skills: Python, SQL, Power BI, Advanced Excel, Machine Learning
